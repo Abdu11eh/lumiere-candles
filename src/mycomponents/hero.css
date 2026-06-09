@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;1,300&family=Jost:wght@300;400&display=swap');
+
+.lc-hero {
+  background: linear-gradient(
+      to bottom,
+      rgba(18, 10, 5, 0.6) 0%,
+      rgba(18, 10, 5, 0.75) 70%,
+      rgba(18, 10, 5, 1) 100%
+    ),
+    url('./hero-bg.png') center center / cover no-repeat;
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+.lc-candle {
+  position: absolute;
+  bottom: 0;
+  opacity: 0.5;
+  width: 60px;
+}
+
+.lc-candle-left {
+  left: 48px;
+}
+
+.lc-candle-right {
+  right: 48px;
+  width: 44px;
+}
+
+.lc-content {
+  text-align: center;
+  padding: 80px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.lc-eyebrow {
+  font-family: 'Jost', sans-serif;
+  font-weight: 300;
+  font-size: 11px;
+  letter-spacing: 5px;
+  color: #c9a96e;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+  animation: fadeUp 0.8s ease 0.2s both;
+}
+
+.lc-brand {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 300;
+  font-size: clamp(48px, 10vw, 80px);
+  line-height: 1.05;
+  color: #f5edd8;
+  animation: fadeUp 0.9s ease 0.4s both;
+}
+
+.lc-brand em {
+  font-style: italic;
+  color: #c9a96e;
+}
+
+.lc-divider {
+  width: 48px;
+  height: 1px;
+  background: #c9a96e;
+  margin: 28px auto;
+  animation: fadeIn 0.8s ease 0.7s both;
+}
+
+.lc-tagline {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 22px;
+  color: #b8aa90;
+  max-width: 380px;
+  margin-bottom: 44px;
+  animation: fadeUp 0.9s ease 0.85s both;
+}
+
+.lc-btn {
+  font-family: 'Jost', sans-serif;
+  font-size: 11px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #1a1408;
+  background: #c9a96e;
+  border: none;
+  padding: 16px 44px;
+  cursor: pointer;
+  transition: background 0.25s, transform 0.18s;
+  animation: fadeUp 0.9s ease 1.05s both;
+}
+
+.lc-btn:hover {
+  background: #f5edd8;
+  transform: translateY(-1px);
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}

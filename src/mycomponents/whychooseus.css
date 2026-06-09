@@ -1,0 +1,80 @@
+.lc-why {
+  background: #0e0c07;
+  padding: 80px 0;
+}
+
+.lc-why-eyebrow {
+  font-family: 'Jost', sans-serif;
+  font-weight: 400;
+  font-size: 11px;
+  letter-spacing: 5px;
+  color: #c9a96e;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.lc-why-heading {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 600;
+  font-size: clamp(32px, 5vw, 52px);
+  color: #f5edd8;
+  margin-bottom: 0;
+}
+
+.lc-why-heading em {
+  font-style: italic;
+  color: #c9a96e;
+}
+
+.lc-divider {
+  width: 48px;
+  height: 1px;
+  background: #c9a96e;
+  margin: 24px auto;
+}
+
+.lc-why-card {
+  background: #12100a;
+  border: 1px solid #2e2510;
+  padding: 40px 28px;
+  height: 100%;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: border-color 0.3s, transform 0.3s;
+  cursor: default;
+}
+
+.lc-why-card:hover {
+  border-color: #c9a96e;
+  transform: translateY(-4px);
+}
+
+.lc-why-icon {
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lc-why-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 600;
+  font-size: 22px;
+  color: #f5edd8;
+  letter-spacing: 0.5px;
+  margin-bottom: 14px;
+  text-align: center;
+}
+
+.lc-why-text {
+  font-family: 'Jost', sans-serif;
+  font-weight: 300;
+  font-size: 13px;
+  color: #9a8e7a;
+  line-height: 1.9;
+  letter-spacing: 0.3px;
+  margin: 0;
+  text-align: center;
+}

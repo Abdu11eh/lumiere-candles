@@ -1,0 +1,79 @@
+.lc-about {
+  background: linear-gradient(
+      to bottom,
+      rgba(18, 10, 5, 1) 0%,
+      rgba(18, 10, 5, 0.82) 15%,
+      rgba(18, 10, 5, 0.82) 85%,
+      rgba(18, 10, 5, 1) 100%
+    ),
+    url('./about-bg.png') center center / cover no-repeat;
+  padding: 100px 0;
+  margin-top: -2px;
+}
+
+.lc-about-eyebrow {
+  font-family: 'Jost', sans-serif;
+  font-weight: 400;
+  font-size: 11px;
+  letter-spacing: 5px;
+  color: #c9a96e;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+}
+
+.lc-about-heading {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 600;
+  font-size: clamp(36px, 6vw, 56px);
+  line-height: 1.15;
+  color: #f5edd8;
+  margin-bottom: 0;
+}
+
+.lc-about-heading em {
+  font-style: italic;
+  color: #c9a96e;
+}
+
+.lc-divider {
+  width: 48px;
+  height: 1px;
+  background: #c9a96e;
+  margin: 28px auto;
+}
+
+.lc-about-text {
+  font-family: 'Jost', sans-serif;
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 2;
+  color: #d4c9b0;
+  max-width: 600px;
+  margin: 0 auto;
+  letter-spacing: 0.3px;
+}
+
+.lc-pillar {
+  border-top: 1px solid #3a2e18;
+  padding-top: 28px;
+  margin-top: 12px;
+}
+
+.lc-pillar-title {
+  font-family: 'Jost', sans-serif;
+  font-weight: 400;
+  font-size: 11px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #c9a96e;
+  margin-bottom: 12px;
+}
+
+.lc-pillar-text {
+  font-family: 'Jost', sans-serif;
+  font-size: 13px;
+  font-weight: 300;
+  color: #9a8e7a;
+  line-height: 1.8;
+  letter-spacing: 0.3px;
+}

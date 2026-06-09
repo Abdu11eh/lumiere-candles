@@ -1,0 +1,227 @@
+.lc-checkout {
+  background: linear-gradient(
+      to bottom,
+      rgba(10, 6, 2, 0.75) 0%,
+      rgba(10, 6, 2, 0.75) 100%
+    ),
+    url('./checkout-bg.png') center center / cover no-repeat fixed;
+  min-height: 100vh;
+  padding: 60px 0 100px;
+}
+
+.lc-back-btn {
+  background: transparent;
+  border: none;
+  color: #c9a96e;
+  font-family: 'Jost', sans-serif;
+  font-weight: 300;
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 40px;
+  display: block;
+  transition: color 0.2s;
+}
+
+.lc-back-btn:hover {
+  color: #f5edd8;
+}
+
+.lc-checkout-eyebrow {
+  font-family: 'Jost', sans-serif;
+  font-weight: 400;
+  font-size: 11px;
+  letter-spacing: 5px;
+  color: #c9a96e;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.lc-checkout-heading {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 600;
+  font-size: clamp(32px, 5vw, 52px);
+  color: #ffffff;
+  margin-bottom: 0;
+}
+
+.lc-checkout-heading em {
+  font-style: italic;
+  color: #c9a96e;
+}
+
+.lc-divider {
+  width: 48px;
+  height: 1px;
+  background: #c9a96e;
+  margin: 24px 0;
+}
+
+.lc-section-label {
+  font-family: 'Jost', sans-serif;
+  font-weight: 400;
+  font-size: 10px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #c9a96e;
+  margin-bottom: 20px;
+}
+
+.lc-order-list {
+  border-top: 1px solid #3a2e18;
+}
+
+.lc-order-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+  border-bottom: 1px solid #3a2e18;
+}
+
+.lc-order-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  text-align: right;
+}
+
+.lc-order-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 600;
+  font-size: 20px;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+.lc-order-size {
+  font-family: 'Jost', sans-serif;
+  font-weight: 300;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #8b7d65;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.lc-order-qty {
+  font-family: 'Jost', sans-serif;
+  font-weight: 300;
+  font-size: 13px;
+  color: #9a8e7a;
+  margin-bottom: 0;
+}
+
+.lc-order-price {
+  font-family: 'Jost', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: #f5c842;
+  margin: 0;
+}
+
+.lc-order-remove {
+  background: transparent;
+  border: 1px solid #4a3820;
+  color: #8b7d65;
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+  font-size: 11px;
+  transition: border-color 0.2s, color 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lc-order-remove:hover {
+  border-color: #c9a96e;
+  color: #c9a96e;
+}
+
+.lc-order-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 0;
+  border-top: 1px solid #c9a96e;
+  margin-top: 8px;
+}
+
+.lc-order-total span:first-child {
+  font-family: 'Jost', sans-serif;
+  font-weight: 400;
+  font-size: 11px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: #c9a96e;
+}
+
+.lc-order-total span:last-child {
+  font-family: 'Jost', sans-serif;
+  font-weight: 600;
+  font-size: 28px;
+  color: #ffffff;
+  letter-spacing: 1px;
+}
+
+.lc-empty-cart {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: 18px;
+  color: #8b7d65;
+  padding: 20px 0;
+}
+
+.lc-input {
+  width: 100%;
+  background: rgba(10, 6, 2, 0.7);
+  border: 1px solid #c9a96e;
+  color: #ffffff;
+  padding: 12px 16px;
+  font-family: 'Jost', sans-serif;
+  font-size: 13px;
+  font-weight: 300;
+  letter-spacing: 1px;
+  outline: none;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.lc-input::placeholder {
+  color: #8b7d65;
+  font-family: 'Jost', sans-serif;
+  font-weight: 300;
+  letter-spacing: 1px;
+}
+
+.lc-input:focus {
+  border-color: #f5edd8;
+  background: rgba(10, 6, 2, 0.85);
+}
+
+.lc-submit-btn {
+  width: 100%;
+  background: #c9a96e;
+  color: #1a1408;
+  border: none;
+  padding: 16px;
+  font-family: 'Jost', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.25s;
+}
+
+.lc-submit-btn:hover {
+  background: #f5edd8;
+}
+
+.lc-submit-btn:disabled {
+  background: #2e2510;
+  color: #4a3f2f;
+  cursor: not-allowed;
+}
